@@ -59,13 +59,3 @@ COR-Assessing-Typing-Speed-App/
 
 - [Python](https://www.python.org/)
 - [Tkinter](https://docs.python.org/3/library/tkinter.html)
-
-## Possible improvements
-
-Some useful ideas for a future version:
-
-- Add different test lengths, such as 30 or 120 seconds
-- Highlight incorrect characters while the user is typing
-- Save previous scores and show progress over time
-- Add a high-score table
-- Let users choose a typing topic or difficulty level
